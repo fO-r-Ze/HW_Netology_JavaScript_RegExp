@@ -1,0 +1,18 @@
+npm init
+
+Устанавливаем Jest и Babel
+npm install --save-dev jest @babel/core @babel/preset-env babel-jest
+
+Устанавливаем ESLint и стандартный конфиг (airbnb-base для строгих правил)
+npm install --save-dev eslint eslint-config-airbnb-base eslint-plugin-import eslint-plugin-jest
+
+Создаем структуру файлов (babel.config.js и .eslintrc.js) и папок (src и __tests__)
+
+Линтинг
+npm run lint
+npm run lint:fix
+
+Тесты и покрытие
+npm test
+npm run test:coverage
+
